@@ -387,7 +387,85 @@ section {
 }
 
 /* ========================================
-   10. EDUCATION SECTION
+   10. CERTIFICATIONS SECTION
+======================================== */
+
+.certifications-section {
+    background-color: var(--bg-color);
+}
+
+.certificate-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 300px));
+    justify-content: center;
+    gap: 25px;
+}
+
+.certificate-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 35px 30px;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    transition: var(--transition);
+}
+
+.certificate-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--primary-color);
+}
+
+.certificate-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    margin-bottom: 20px;
+    border-radius: 50%;
+    background-color: rgba(56, 189, 248, 0.1);
+    color: var(--primary-color);
+    font-size: 28px;
+}
+
+.certificate-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 8px;
+}
+
+.certificate-issuer,
+.certificate-date {
+    color: var(--muted-color);
+}
+
+.certificate-date {
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.certificate-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    padding: 10px 18px;
+    border: 1px solid var(--primary-color);
+    border-radius: 6px;
+    color: var(--primary-color);
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.certificate-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--bg-color);
+}
+
+/* ========================================
+   11. EDUCATION SECTION
 ======================================== */
 
 .education-card {
@@ -416,7 +494,7 @@ ol {
 
 
 /* ========================================
-   11. CONTACT SECTION
+   12. CONTACT SECTION
 ======================================== */
 
 .contact-section {
@@ -464,7 +542,7 @@ ol {
 
 
 /* ========================================
-   12. SOCIAL LINKS
+   13. SOCIAL LINKS
 ======================================== */
 
 .social-list {
@@ -491,7 +569,7 @@ ol {
 
 
 /* ========================================
-   13. FOOTER
+   14. FOOTER
 ======================================== */
 
 .site-footer {
@@ -508,7 +586,7 @@ ol {
 
 
 /* ========================================
-   14. ACCESSIBILITY
+   15. ACCESSIBILITY
 ======================================== */
 
 .skip-link {
@@ -527,7 +605,7 @@ ol {
 
 
 /* ========================================
-   15. RESPONSIVE DESIGN
+   16. RESPONSIVE DESIGN
 ======================================== */
 
 @media (max-width: 900px) {
