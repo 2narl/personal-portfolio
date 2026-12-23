@@ -531,20 +531,71 @@ ol {
 
 @media (max-width: 650px) {
 
+    html {
+        scroll-padding-top: 125px;
+    }
+
     section {
         padding: 65px 0;
     }
 
     .header-container {
+        width: 100%;
+        min-height: auto;
         flex-direction: column;
-        justify-content: center;
-        padding: 15px 0;
+        align-items: stretch;
+        gap: 8px;
+        padding: 12px 0 0;
+    }
+
+    .brand-logo {
+        align-self: center;
+    }
+
+    .primary-nav {
+        width: 100%;
+        overflow-x: auto;
+        scrollbar-width: none;
+        border-top: 1px solid var(--border-color);
+    }
+
+    .primary-nav::-webkit-scrollbar {
+        display: none;
     }
 
     .primary-nav .nav-list {
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 12px 18px;
+        width: max-content;
+        min-width: 100%;
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        gap: 8px;
+        padding: 9px 5%;
+    }
+
+    .nav-list a {
+        display: block;
+        padding: 6px 12px;
+        border: 1px solid transparent;
+        border-radius: 999px;
+        white-space: nowrap;
+    }
+
+    .nav-list a:hover,
+    .nav-list a:focus {
+        background-color: rgba(56, 189, 248, 0.1);
+        border-color: var(--border-color);
+    }
+
+    .nav-list .nav-link-cta {
+        color: var(--bg-color);
+        background-color: var(--primary-color);
+    }
+
+    .nav-list .nav-link-cta:hover,
+    .nav-list .nav-link-cta:focus {
+        color: var(--bg-color);
+        background-color: #0ea5e9;
+        border-color: #0ea5e9;
     }
 
     .hero-section {
