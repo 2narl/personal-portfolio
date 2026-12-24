@@ -823,5 +823,15 @@
         </nav>
       </div>
     </footer>
+    <script>
+      const menuToggle = document.getElementById("mobile-nav-toggle");
+      const navLinks = document.querySelectorAll(".primary-nav .nav-list a");
+
+      navLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          menuToggle.checked = false;
+        });
+      });
+    </script>
   </body>
 </html>

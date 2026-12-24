@@ -712,6 +712,13 @@ ol {
         margin-bottom: 10px;
     }
 
+    body:has(#mobile-nav-toggle:checked) {
+        overflow: hidden;
+        height: 100vh;
+        overscroll-behavior: none;
+    }
+
+
     .menu-toggle {
         position: relative;
         z-index: 1002;
@@ -774,7 +781,9 @@ ol {
         transition:
             transform 0.3s ease,
             visibility 0s linear 0.3s;
+        
     }
+
 
     #mobile-nav-toggle:checked ~ .primary-nav {
         transform: translateX(0);
