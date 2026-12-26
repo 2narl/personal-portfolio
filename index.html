@@ -27,13 +27,13 @@
 
     <meta property="og:url" content="https://aryalnarayan.com.np" />
 
-    <meta property="og:image" content="images/Profile.jpg" />
+    <meta property="og:image" content="images/profile.jpeg" />
 
     <!-- Page Title -->
     <title>Narayan Aryal | Aspiring Software Developer</title>
 
     <!-- Favicon -->
-    <link rel="icon" type="image/jpeg" href="images/favicon1.jpeg" />
+    <link rel="icon" type="image/jpeg" href="images/favicon.jpeg" />
 
     <!-- External CSS -->
     <link rel="stylesheet" href="css/style.css" />
@@ -58,7 +58,7 @@
         <!-- Logo -->
         <a href="#home" class="brand-logo" aria-label="Narayan Aryal Home">
           <div class="logo">
-            <img src="images/favicon1.jpeg" alt="Logo" />
+            <img src="images/logo.jpeg" alt="Logo" />
             <span class="logo-text"> Narayan Aryal </span>
           </div>
         </a>
@@ -155,12 +155,19 @@
 
           <figure class="hero-media">
             <div class="profile-image-wrapper">
+              <picture>
+                <!-- Mobile Profile Image -->
+                <source
+                  media="(max-width: 768px)"
+                  srcset="images/profile.jpg"
+                />
+              </picture>
               <img
-                src="images/favicon.jpeg"
+                src="images/profile.jpeg"
                 alt="Narayan Aryal - BIT Student"
                 class="profile-image"
-                width="200"
-                height="200"
+                width="600"
+                height="750"
               />
             </div>
 
