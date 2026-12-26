@@ -47,7 +47,7 @@
     />
   </head>
 
-  <body class="theme-dark">
+  <body>
     <!-- Skip Navigation -->
     <a href="#main-content" class="skip-link"> Skip to main content </a>
 
@@ -59,7 +59,7 @@
         <a href="#home" class="brand-logo" aria-label="Narayan Aryal Home">
           <div class="logo">
             <img src="images/logo.jpeg" alt="Logo" />
-            <span class="logo-text"> Narayan Aryal </span>
+            <span> Narayan Aryal </span>
           </div>
         </a>
 
@@ -81,30 +81,35 @@
           class="primary-nav"
           id="primary-navigation"
           aria-label="Primary Navigation"
-          aria-hidden="false"
         >
           <ul class="nav-list">
             <li>
-              <a href="#home" class="nav-link"> Home </a>
+              <a href="#home"> Home </a>
             </li>
 
             <li>
-              <a href="#about" class="nav-link"> About </a>
+              <a href="#about"> About </a>
             </li>
 
             <li>
-              <a href="#skills" class="nav-link"> Skills </a>
+              <a href="#skills"> Skills </a>
             </li>
 
             <li>
-              <a href="#projects" class="nav-link"> Projects </a>
+              <a href="#projects"> Projects </a>
             </li>
 
             <li>
-              <a href="#education" class="nav-link"> Education </a>
+              <a href="#learning"> Learning </a>
             </li>
 
-            <a href="#contact" class="nav-link nav-link-cta"> Contact </a>
+            <li>
+              <a href="#education"> Education </a>
+            </li>
+
+            <li>
+              <a href="#contact"> Contact </a>
+            </li>
           </ul>
         </nav>
       </div>
@@ -115,17 +120,17 @@
       <!--  HERO SECTION  -->
 
       <section id="home" class="hero-section" aria-labelledby="hero-heading">
-        <div class="container hero-container">
+        <div class="container">
           <div class="hero-content">
-            <p class="hero-greeting">Welcome to my portfolio</p>
+            <p>Welcome to my portfolio</p>
 
-            <h1 id="hero-heading" class="hero-title">Hi, I'm Narayan Aryal</h1>
+            <h1 id="hero-heading">Hi, I'm Narayan Aryal</h1>
 
-            <p class="hero-subtitle">
+            <p>
               BIT Student | Aspiring Software Developer | Technology Enthusiast
             </p>
 
-            <p class="hero-description">
+            <p>
               I am a BIT student passionate about programming, software
               development, and exploring modern technologies. Currently working
               with C, C++, and Python while learning web development, computer
@@ -134,7 +139,7 @@
 
             <!-- Hero Buttons -->
 
-            <div class="hero-actions">
+            <div>
               <a href="#projects" class="btn btn-primary"> View My Projects </a>
 
               <a href="#contact" class="btn btn-secondary"> Contact Me </a>
@@ -145,13 +150,6 @@
 
           <figure class="hero-media">
             <div class="profile-image-wrapper">
-              <picture>
-                <!-- Mobile Profile Image -->
-                <source
-                  media="(max-width: 768px)"
-                  srcset="images/profile.jpg"
-                />
-              </picture>
               <img
                 src="images/profile.jpeg"
                 alt="Narayan Aryal - BIT Student"
@@ -161,10 +159,6 @@
                 loading="eager"
               />
             </div>
-
-            <!-- <figcaption class="visually-hidden">
-              Profile photograph of Narayan Aryal.
-            </figcaption> -->
           </figure>
         </div>
       </section>
@@ -181,7 +175,7 @@
             </p>
           </header>
 
-          <div class="about-content">
+          <div>
             <!-- About Description -->
 
             <div class="about-text">
@@ -203,14 +197,14 @@
 
             <!-- Technical Interests -->
 
-            <div class="about-interests">
-              <h3 class="interests-heading">Areas of Interest</h3>
+            <div>
+              <h3>Areas of Interest</h3>
 
               <ul class="interests-list">
                 <li class="interest-card">
                   <h4 class="interest-title">Software Development</h4>
 
-                  <p class="interest-description">
+                  <p>
                     Building practical applications and improving programming
                     and problem-solving skills.
                   </p>
@@ -219,7 +213,7 @@
                 <li class="interest-card">
                   <h4 class="interest-title">Web Development</h4>
 
-                  <p class="interest-description">
+                  <p>
                     Exploring front-end development using HTML, CSS, and
                     JavaScript.
                   </p>
@@ -228,7 +222,7 @@
                 <li class="interest-card">
                   <h4 class="interest-title">Computer Networking</h4>
 
-                  <p class="interest-description">
+                  <p>
                     Learning network architecture, communication protocols, and
                     network infrastructure.
                   </p>
@@ -237,7 +231,7 @@
                 <li class="interest-card">
                   <h4 class="interest-title">Cybersecurity</h4>
 
-                  <p class="interest-description">
+                  <p>
                     Exploring system security, ethical hacking, and security
                     fundamentals.
                   </p>
@@ -252,7 +246,6 @@
 
       <section
         id="skills"
-        class="skills-section"
         aria-labelledby="skills-heading"
       >
         <div class="container">
@@ -268,12 +261,12 @@
             <!-- Programming Languages -->
 
             <article class="skill-category-card">
-              <h3 class="skill-category-title">Programming Languages</h3>
+              <h3>Programming Languages</h3>
 
               <ul class="skill-list">
                 <li class="skill-item">
                   <i
-                    class="skill-icon devicon-c-plain colored"
+                    class="devicon-c-plain colored"
                     aria-hidden="true"
                   ></i>
 
@@ -282,7 +275,7 @@
 
                 <li class="skill-item">
                   <i
-                    class="skill-icon devicon-cplusplus-plain colored"
+                    class="devicon-cplusplus-plain colored"
                     aria-hidden="true"
                   ></i>
 
@@ -291,7 +284,7 @@
 
                 <li class="skill-item">
                   <i
-                    class="skill-icon devicon-python-plain colored"
+                    class="devicon-python-plain colored"
                     aria-hidden="true"
                   ></i>
 
@@ -303,12 +296,12 @@
             <!-- Web Development -->
 
             <article class="skill-category-card">
-              <h3 class="skill-category-title">Web Development</h3>
+              <h3>Web Development</h3>
 
               <ul class="skill-list">
                 <li class="skill-item">
                   <i
-                    class="skill-icon devicon-html5-plain colored"
+                    class="devicon-html5-plain colored"
                     aria-hidden="true"
                   ></i>
 
@@ -317,7 +310,7 @@
 
                 <li class="skill-item">
                   <i
-                    class="skill-icon devicon-css3-plain colored"
+                    class="devicon-css3-plain colored"
                     aria-hidden="true"
                   ></i>
 
@@ -326,7 +319,7 @@
 
                 <li class="skill-item">
                   <i
-                    class="skill-icon devicon-javascript-plain colored"
+                    class="devicon-javascript-plain colored"
                     aria-hidden="true"
                   ></i>
 
@@ -338,12 +331,12 @@
             <!-- Tools and Technologies -->
 
             <article class="skill-category-card">
-              <h3 class="skill-category-title">Tools &amp; Technologies</h3>
+              <h3>Tools &amp; Technologies</h3>
 
               <ul class="skill-list">
                 <li class="skill-item">
                   <i
-                    class="skill-icon devicon-git-plain colored"
+                    class="devicon-git-plain colored"
                     aria-hidden="true"
                   ></i>
 
@@ -352,7 +345,7 @@
 
                 <li class="skill-item">
                   <i
-                    class="skill-icon devicon-github-original"
+                    class="devicon-github-original"
                     aria-hidden="true"
                   ></i>
 
@@ -361,7 +354,7 @@
 
                 <li class="skill-item">
                   <i
-                    class="skill-icon devicon-vscode-plain colored"
+                    class="devicon-vscode-plain colored"
                     aria-hidden="true"
                   ></i>
 
@@ -370,7 +363,7 @@
 
                 <li class="skill-item">
                   <i
-                    class="skill-icon devicon-linux-plain"
+                    class="devicon-linux-plain"
                     aria-hidden="true"
                   ></i>
 
@@ -402,22 +395,18 @@
             <!-- Hospital Management System -->
 
             <article class="project-card">
-              <div class="project-card-header">
-                <h3 class="project-title">Hospital Management System</h3>
-              </div>
+              <h3>Hospital Management System</h3>
 
-              <div class="project-card-body">
-                <p class="project-description">
-                  A console-based Hospital Management System developed using C.
-                  The project focuses on managing hospital-related information
-                  and organizing basic hospital operations.
-                </p>
+              <p>
+                A console-based Hospital Management System developed using C.
+                The project focuses on managing hospital-related information
+                and organizing basic hospital operations.
+              </p>
 
-                <p class="project-tech"><strong>Technology:</strong>C</p>
-              </div>
+              <p><strong>Technology:</strong>C</p>
 
-              <footer class="project-card-footer">
-                <span class="project-status"> Academic Project </span>
+              <footer>
+                <span> Academic Project </span>
                 <a
                   class="project-link"
                   href="https://github.com/2narl/Hospital-mgmt-project-of-c.git"
@@ -432,22 +421,18 @@
             <!-- Smart Attendance System -->
 
             <article class="project-card">
-              <div class="project-card-header">
-                <h3 class="project-title">Smart Attendance System</h3>
-              </div>
+              <h3>Smart Attendance System</h3>
 
-              <div class="project-card-body">
-                <p class="project-description">
-                  A console-based Smart Attendance System developed using C++.
-                  The project focuses on maintaining student attendance records
-                  and simplifying attendance-related operations.
-                </p>
+              <p>
+                A console-based Smart Attendance System developed using C++.
+                The project focuses on maintaining student attendance records
+                and simplifying attendance-related operations.
+              </p>
 
-                <p class="project-tech"><strong>Technology:</strong> C++</p>
-              </div>
+              <p><strong>Technology:</strong> C++</p>
 
-              <footer class="project-card-footer">
-                <span class="project-status"> Academic Project </span>
+              <footer>
+                <span> Academic Project </span>
                 <a
                   class="project-link"
                   href="https://github.com/2narl/Smart_Attendance_System_II-Semester.git"
@@ -607,6 +592,7 @@
       <!-- ================= LEARNING & PRACTICE SECTION ================= -->
 
       <section
+        id="learning"
         class="learning-section"
         aria-labelledby="learning-heading"
       >
@@ -711,22 +697,20 @@
             <p class="section-subtitle">My academic background.</p>
           </header>
 
-          <ol class="education-timeline">
-            <li class="timeline-item">
+          <ol>
+            <li>
               <article class="education-card">
-                <div class="education-meta">
-                  <span class="education-status"> Currently Studying </span>
-                </div>
+                <span> Currently Studying </span>
 
-                <h3 class="education-degree">
+                <h3>
                   Bachelor of Information Technology (BIT)
                 </h3>
 
-                <p class="education-institution">
+                <p>
                   Purbanchal University, Nepal
                 </p>
 
-                <p class="education-level">Third Semester</p>
+                <p>Third Semester</p>
               </article>
             </li>
           </ol>
@@ -838,7 +822,7 @@
               <h3 class="contact-form-title">Send a Message</h3>
 
               <div class="form-group">
-                <label for="contact-name" class="form-label"> Name </label>
+                <label for="contact-name"> Name </label>
 
                 <input
                   type="text"
@@ -852,7 +836,7 @@
               </div>
 
               <div class="form-group">
-                <label for="contact-email" class="form-label"> Email </label>
+                <label for="contact-email"> Email </label>
 
                 <input
                   type="email"
@@ -866,7 +850,7 @@
               </div>
 
               <div class="form-group">
-                <label for="contact-subject" class="form-label">
+                <label for="contact-subject">
                   Subject
                 </label>
 
@@ -881,7 +865,7 @@
               </div>
 
               <div class="form-group">
-                <label for="contact-message" class="form-label">
+                <label for="contact-message">
                   Message
                 </label>
 
@@ -908,14 +892,14 @@
     <!-- ================= FOOTER ================= -->
 
     <footer class="site-footer">
-      <div class="container footer-container">
-        <p class="footer-copyright">
+      <div class="container">
+        <p>
           &copy; 2026 Narayan Aryal. All Rights Reserved.
         </p>
 
         <!-- Social Links -->
 
-        <nav class="footer-social" aria-label="Social Media Links">
+        <nav aria-label="Social Media Links">
           <ul class="social-list">
             <li>
               <a
