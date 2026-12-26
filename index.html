@@ -244,10 +244,7 @@
 
       <!-- ================= SKILLS SECTION ================= -->
 
-      <section
-        id="skills"
-        aria-labelledby="skills-heading"
-      >
+      <section id="skills" aria-labelledby="skills-heading">
         <div class="container">
           <header class="section-header">
             <h2 id="skills-heading" class="section-title">Technical Skills</h2>
@@ -265,10 +262,7 @@
 
               <ul class="skill-list">
                 <li class="skill-item">
-                  <i
-                    class="devicon-c-plain colored"
-                    aria-hidden="true"
-                  ></i>
+                  <i class="devicon-c-plain colored" aria-hidden="true"></i>
 
                   <span class="skill-name">C</span>
                 </li>
@@ -300,19 +294,13 @@
 
               <ul class="skill-list">
                 <li class="skill-item">
-                  <i
-                    class="devicon-html5-plain colored"
-                    aria-hidden="true"
-                  ></i>
+                  <i class="devicon-html5-plain colored" aria-hidden="true"></i>
 
                   <span class="skill-name">HTML5</span>
                 </li>
 
                 <li class="skill-item">
-                  <i
-                    class="devicon-css3-plain colored"
-                    aria-hidden="true"
-                  ></i>
+                  <i class="devicon-css3-plain colored" aria-hidden="true"></i>
 
                   <span class="skill-name">CSS3</span>
                 </li>
@@ -335,19 +323,13 @@
 
               <ul class="skill-list">
                 <li class="skill-item">
-                  <i
-                    class="devicon-git-plain colored"
-                    aria-hidden="true"
-                  ></i>
+                  <i class="devicon-git-plain colored" aria-hidden="true"></i>
 
                   <span class="skill-name">Git</span>
                 </li>
 
                 <li class="skill-item">
-                  <i
-                    class="devicon-github-original"
-                    aria-hidden="true"
-                  ></i>
+                  <i class="devicon-github-original" aria-hidden="true"></i>
 
                   <span class="skill-name">GitHub</span>
                 </li>
@@ -362,10 +344,7 @@
                 </li>
 
                 <li class="skill-item">
-                  <i
-                    class="devicon-linux-plain"
-                    aria-hidden="true"
-                  ></i>
+                  <i class="devicon-linux-plain" aria-hidden="true"></i>
 
                   <span class="skill-name">Linux</span>
                 </li>
@@ -399,8 +378,8 @@
 
               <p>
                 A console-based Hospital Management System developed using C.
-                The project focuses on managing hospital-related information
-                and organizing basic hospital operations.
+                The project focuses on managing hospital-related information and
+                organizing basic hospital operations.
               </p>
 
               <p><strong>Technology:</strong>C</p>
@@ -424,9 +403,9 @@
               <h3>Smart Attendance System</h3>
 
               <p>
-                A console-based Smart Attendance System developed using C++.
-                The project focuses on maintaining student attendance records
-                and simplifying attendance-related operations.
+                A console-based Smart Attendance System developed using C++. The
+                project focuses on maintaining student attendance records and
+                simplifying attendance-related operations.
               </p>
 
               <p><strong>Technology:</strong> C++</p>
@@ -678,7 +657,6 @@
                 </a>
               </div>
             </article>
-
           </div>
         </div>
       </section>
@@ -702,13 +680,9 @@
               <article class="education-card">
                 <span> Currently Studying </span>
 
-                <h3>
-                  Bachelor of Information Technology (BIT)
-                </h3>
+                <h3>Bachelor of Information Technology (BIT)</h3>
 
-                <p>
-                  Purbanchal University, Nepal
-                </p>
+                <p>Purbanchal University, Nepal</p>
 
                 <p>Third Semester</p>
               </article>
@@ -850,9 +824,7 @@
               </div>
 
               <div class="form-group">
-                <label for="contact-subject">
-                  Subject
-                </label>
+                <label for="contact-subject"> Subject </label>
 
                 <input
                   type="text"
@@ -865,9 +837,7 @@
               </div>
 
               <div class="form-group">
-                <label for="contact-message">
-                  Message
-                </label>
+                <label for="contact-message"> Message </label>
 
                 <textarea
                   id="contact-message"
@@ -893,9 +863,7 @@
 
     <footer class="site-footer">
       <div class="container">
-        <p>
-          &copy; 2026 Narayan Aryal. All Rights Reserved.
-        </p>
+        <p>&copy; 2026 Narayan Aryal. All Rights Reserved.</p>
 
         <!-- Social Links -->
 
@@ -941,6 +909,49 @@
           menuToggle.checked = false;
         });
       });
+    </script>
+
+    <!-- EmailJS SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script>
+      // Initialize EmailJS
+      emailjs.init({
+        publicKey: "YuqrnxM_j4nVmv0cW",
+      });
+
+      // Contact Form
+      const contactForm = document.querySelector(".contact-form");
+
+      if (contactForm) {
+        contactForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          const submitButton = contactForm.querySelector(
+            'button[type="submit"]',
+          );
+
+          submitButton.disabled = true;
+          submitButton.textContent = "Sending...";
+
+          emailjs
+            .sendForm("service_d24mrbd", "template_5enk3s8", contactForm)
+            .then(function () {
+              alert("Message sent successfully!");
+
+              contactForm.reset();
+            })
+            .catch(function (error) {
+              console.error("EmailJS Error:", error);
+
+              alert("Failed to send message. Please try again.");
+            })
+            .finally(function () {
+              submitButton.disabled = false;
+              submitButton.textContent = "Send a Message";
+            });
+        });
+      }
     </script>
   </body>
 </html>
