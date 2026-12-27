@@ -37,8 +37,6 @@ I am passionate about programming, software development, web technologies, compu
     ├── index.html
     ├── css/
     │   └── style.css
-    ├── js/
-    │   └── script.js
     ├── images/
     │   ├── profile.jpg
     │   └── favicon.png
